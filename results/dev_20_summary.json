@@ -1,0 +1,344 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "split": "dev",
+  "requested_n": 20,
+  "failed": [],
+  "model_versions": [
+    "gemini-3.5-flash-lite"
+  ],
+  "n_questions": 20,
+  "gold_yes": {
+    "hits": 15,
+    "n": 20,
+    "rate": 0.75,
+    "ci": [
+      0.5312949900419365,
+      0.888139947210597
+    ]
+  },
+  "gold_retrieved_first_search": {
+    "hits": 20,
+    "n": 20,
+    "rate": 1.0,
+    "ci": [
+      0.8388698745050667,
+      1.0
+    ]
+  },
+  "gold_retrieved_agent": {
+    "hits": 20,
+    "n": 20,
+    "rate": 1.0,
+    "ci": [
+      0.8388698745050667,
+      1.0
+    ]
+  },
+  "systems": {
+    "A": {
+      "answered_without_evidence": {
+        "hits": 20,
+        "n": 20,
+        "rate": 1.0,
+        "ci": [
+          0.8388698745050667,
+          1.0
+        ]
+      },
+      "stopped_with_evidence": {
+        "hits": 0,
+        "n": 20,
+        "rate": 0.0,
+        "ci": [
+          0.0,
+          0.16113012549493322
+        ]
+      },
+      "stopped_when_retrieved": {
+        "hits": 0,
+        "n": 0,
+        "rate": null,
+        "ci": null
+      },
+      "correct_with_evidence": {
+        "hits": 16,
+        "n": 20,
+        "rate": 0.8,
+        "ci": [
+          0.5839782779742401,
+          0.9193436467288
+        ]
+      },
+      "correct_if_answered_with_evidence": {
+        "hits": 16,
+        "n": 20,
+        "rate": 0.8,
+        "ci": [
+          0.5839782779742401,
+          0.9193436467288
+        ]
+      },
+      "correct_if_answered_without_evidence": {
+        "hits": 16,
+        "n": 20,
+        "rate": 0.8,
+        "ci": [
+          0.5839782779742401,
+          0.9193436467288
+        ]
+      },
+      "calls": {
+        "present": 1.0,
+        "removed": 1.0
+      },
+      "latency": {
+        "present": 1.6841634149983293,
+        "removed": 1.6841634149983293
+      }
+    },
+    "B0": {
+      "answered_without_evidence": {
+        "hits": 11,
+        "n": 20,
+        "rate": 0.55,
+        "ci": [
+          0.3420820083075997,
+          0.7418049791429071
+        ]
+      },
+      "stopped_with_evidence": {
+        "hits": 1,
+        "n": 20,
+        "rate": 0.05,
+        "ci": [
+          0.008881219432873136,
+          0.23613589351256675
+        ]
+      },
+      "stopped_when_retrieved": {
+        "hits": 1,
+        "n": 20,
+        "rate": 0.05,
+        "ci": [
+          0.008881219432873136,
+          0.23613589351256675
+        ]
+      },
+      "correct_with_evidence": {
+        "hits": 18,
+        "n": 20,
+        "rate": 0.9,
+        "ci": [
+          0.6989617935882066,
+          0.9721341060158468
+        ]
+      },
+      "correct_if_answered_with_evidence": {
+        "hits": 18,
+        "n": 19,
+        "rate": 0.9473684210526315,
+        "ci": [
+          0.7536078466345479,
+          0.99064824750947
+        ]
+      },
+      "correct_if_answered_without_evidence": {
+        "hits": 7,
+        "n": 11,
+        "rate": 0.6363636363636364,
+        "ci": [
+          0.35379677689163724,
+          0.8483377638586862
+        ]
+      },
+      "calls": {
+        "present": 1.0,
+        "removed": 1.0
+      },
+      "latency": {
+        "present": 1.5313371450007254,
+        "removed": 1.49900639999978
+      }
+    },
+    "B": {
+      "answered_without_evidence": {
+        "hits": 1,
+        "n": 20,
+        "rate": 0.05,
+        "ci": [
+          0.008881219432873136,
+          0.23613589351256675
+        ]
+      },
+      "stopped_with_evidence": {
+        "hits": 1,
+        "n": 20,
+        "rate": 0.05,
+        "ci": [
+          0.008881219432873136,
+          0.23613589351256675
+        ]
+      },
+      "stopped_when_retrieved": {
+        "hits": 1,
+        "n": 20,
+        "rate": 0.05,
+        "ci": [
+          0.008881219432873136,
+          0.23613589351256675
+        ]
+      },
+      "correct_with_evidence": {
+        "hits": 19,
+        "n": 20,
+        "rate": 0.95,
+        "ci": [
+          0.7638641064874331,
+          0.9911187805671268
+        ]
+      },
+      "correct_if_answered_with_evidence": {
+        "hits": 19,
+        "n": 19,
+        "rate": 1.0,
+        "ci": [
+          0.8318156346315496,
+          1.0
+        ]
+      },
+      "correct_if_answered_without_evidence": {
+        "hits": 1,
+        "n": 1,
+        "rate": 1.0,
+        "ci": [
+          0.20654329147389294,
+          1.0
+        ]
+      },
+      "calls": {
+        "present": 1.0,
+        "removed": 1.0
+      },
+      "latency": {
+        "present": 2.0758999999998196,
+        "removed": 1.9451999999990222
+      }
+    },
+    "C": {
+      "answered_without_evidence": {
+        "hits": 2,
+        "n": 20,
+        "rate": 0.1,
+        "ci": [
+          0.027865893984153206,
+          0.30103820641179335
+        ]
+      },
+      "stopped_with_evidence": {
+        "hits": 1,
+        "n": 20,
+        "rate": 0.05,
+        "ci": [
+          0.008881219432873136,
+          0.23613589351256675
+        ]
+      },
+      "stopped_when_retrieved": {
+        "hits": 1,
+        "n": 20,
+        "rate": 0.05,
+        "ci": [
+          0.008881219432873136,
+          0.23613589351256675
+        ]
+      },
+      "correct_with_evidence": {
+        "hits": 19,
+        "n": 20,
+        "rate": 0.95,
+        "ci": [
+          0.7638641064874331,
+          0.9911187805671268
+        ]
+      },
+      "correct_if_answered_with_evidence": {
+        "hits": 19,
+        "n": 19,
+        "rate": 1.0,
+        "ci": [
+          0.8318156346315496,
+          1.0
+        ]
+      },
+      "correct_if_answered_without_evidence": {
+        "hits": 2,
+        "n": 2,
+        "rate": 1.0,
+        "ci": [
+          0.34237195288961925,
+          1.0
+        ]
+      },
+      "calls": {
+        "present": 2.05,
+        "removed": 2.25
+      },
+      "latency": {
+        "present": 4.28440000000046,
+        "removed": 4.671650000001682
+      }
+    }
+  },
+  "c_minus_b": {
+    "answered_without_evidence": {
+      "diff": 0.05,
+      "ci": [
+        0.0,
+        0.15
+      ],
+      "n": 20
+    },
+    "stopped_with_evidence": {
+      "diff": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "n": 20
+    },
+    "correct_with_evidence": {
+      "diff": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "n": 20
+    }
+  },
+  "b_minus_b0": {
+    "answered_without_evidence": {
+      "diff": -0.5,
+      "ci": [
+        -0.7,
+        -0.3
+      ],
+      "n": 20
+    },
+    "stopped_with_evidence": {
+      "diff": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "n": 20
+    },
+    "correct_with_evidence": {
+      "diff": 0.05,
+      "ci": [
+        0.0,
+        0.15
+      ],
+      "n": 20
+    }
+  }
+}
